@@ -1,4 +1,4 @@
-# ibar_landing.py
+# ibar_my_landing.py
 # Landing page personal — Ibar Vivas | Nano Banana Consultoría
 # Construida íntegramente con Reflex (Python full-stack)
 
