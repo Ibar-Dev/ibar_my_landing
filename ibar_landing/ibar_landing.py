@@ -19,7 +19,7 @@ COLORS = dict(
 
 EMAIL = "ibarvivas@es.python.org"
 GITHUB = "https://github.com/Ibar-Dev"
-LINKEDIN = "https://www.linkedin.com/in/ibarvivas/"  
+LINKEDIN = "https://www.linkedin.com/in/ibarvivas/"
 
 SERVICES = [
     dict(
@@ -375,7 +375,7 @@ def footer() -> rx.Component:
     return rx.box(
         rx.flex(
             rx.text(
-                "© 2026 Ibar Vivas — Automatiza tu vida, simplifícala, mejórala.",
+                "© 2026 Ibar Vivas — Nano Banana Consultoría",
                 color=COLORS["text_muted"],
                 font_size="0.85em",
             ),
